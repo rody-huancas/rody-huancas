@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="144" viewBox="0 0 340 144" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Novtiq, Founder · Since 2025: A small studio that builds websites and systems for local businesses.">
+  <title>Novtiq</title>
+  <text x="0" y="27" font-size="17" font-weight="700" fill="#1f2328">Novtiq</text>
+  <text x="0" y="49" font-size="13" fill="#59636e">Founder · Since 2025</text>
+  <text x="0" y="71" font-size="13" fill="#0969da">novtiq.dev ↗</text>
+  <text x="0" y="97" font-size="15" fill="#424a53">A small studio that builds websites and</text>
+  <text x="0" y="119" font-size="15" fill="#424a53">systems for local businesses.</text>
+  <line x1="0" y1="143.5" x2="340" y2="143.5" stroke="rgba(23,23,23,0.14)"/>
+</svg>
