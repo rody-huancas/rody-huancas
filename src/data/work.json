@@ -1,0 +1,28 @@
+[
+  {
+    "slug": "ntt-data",
+    "name": "NTT DATA",
+    "meta": "Software Engineer · Since 2026",
+    "description": "Apps for Movistar Argentina: a React Native app that ships two brands in one binary, its login flow, and a shared component library."
+  },
+  {
+    "slug": "deveru",
+    "name": "Deveru",
+    "meta": "Consultant",
+    "description": "Custom systems for companies in Peru and Latin America: CRMs, internal platforms and products their own teams keep building on.",
+    "href": "https://grupodeveru.com"
+  },
+  {
+    "slug": "novtiq",
+    "name": "Novtiq",
+    "meta": "Founder · Since 2025",
+    "description": "A small studio that builds websites and systems for local businesses.",
+    "href": "https://novtiq.dev"
+  },
+  {
+    "slug": "before",
+    "name": "Before",
+    "meta": "2023 – 2025",
+    "description": "Universidad Señor de Sipán · DATEC Consulting · Appex IA"
+  }
+]
