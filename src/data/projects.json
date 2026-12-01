@@ -1,0 +1,27 @@
+[
+  {
+    "npm": "tabus-js",
+    "name": "tabus-js",
+    "type": "Library",
+    "stack": "TypeScript",
+    "description": "Keeps every open tab of your app in sync. A logout in one tab reaches the others right away; same for state and notifications. Typed messages, zero dependencies, built on BroadcastChannel.",
+    "repo": "https://github.com/rody-huancas/tabus-js",
+    "docs": "https://tabus-js.vercel.app/"
+  },
+  {
+    "npm": "glossic",
+    "name": "glossic",
+    "type": "CLI",
+    "stack": "TypeScript · Node.js",
+    "description": "Reads a codebase and writes its technical docs: what each module does, how to use it and why it's built that way. Made for the project you inherit with no documentation.",
+    "repo": "https://github.com/rody-huancas/glossic"
+  },
+  {
+    "npm": "react-rescuer",
+    "name": "react-rescuer",
+    "type": "Library",
+    "stack": "React · TypeScript",
+    "description": "Error boundaries configured in one place. You define once how errors are caught, shown and reported, instead of wrapping components one by one.",
+    "repo": "https://github.com/rody-huancas/react-rescuer"
+  }
+]
