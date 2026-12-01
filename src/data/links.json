@@ -1,0 +1,22 @@
+[
+  {
+    "file": "portfolio",
+    "icon": "portfolio",
+    "text": "Portfolio"
+  },
+  {
+    "file": "linkedin",
+    "icon": "linkedin",
+    "text": "LinkedIn"
+  },
+  {
+    "file": "email",
+    "icon": "email",
+    "text": "Email"
+  },
+  {
+    "file": "npm",
+    "icon": "npm",
+    "text": "npm"
+  }
+]

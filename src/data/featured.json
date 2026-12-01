@@ -1,0 +1,12 @@
+{
+  "slug": "glup",
+  "name": "Glup",
+  "label": "FEATURED · DESKTOP APP",
+  "stack": "Tauri 2 · Rust · React · TypeScript",
+  "platform": "Windows 10/11",
+  "description": "A desktop buddy for Windows that lives at the top of your screen. Drop a file on it to convert images, merge PDFs, pull audio from videos or transcribe it. Free, and nothing leaves your computer.",
+  "repo": "rody-huancas/glup",
+  "website": "https://glup.novtiq.dev",
+  "logo": "assets/glup/logo.png",
+  "fallbackVersion": "0.1.1"
+}
